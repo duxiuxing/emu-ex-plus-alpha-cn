@@ -46,7 +46,7 @@ BundledGamesView::BundledGamesView(ViewAttachParams attach):
 				app().createSystemWithMedia(std::move(file), info.assetName, info.assetName, e, {}, attachParams(),
 					[this, &info](const Input::Event &e)
 					{
-						app().recentContent.add(info.displayName, info.assetName);
+						app().recentContent.add(info.assetName, info.displayName);
 						app().launchSystem(e);
 					});
 			});
