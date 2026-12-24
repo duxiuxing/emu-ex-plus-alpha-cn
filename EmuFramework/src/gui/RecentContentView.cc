@@ -23,7 +23,7 @@ namespace EmuEx
 RecentContentView::RecentContentView(ViewAttachParams attach, RecentContent &recentContent_):
 	TableView
 	{
-		UI_TEXT("Recent Content"),
+		UI_TEXT("最近打开过的游戏"),
 		attach,
 		[this](TableView::ItemMessage msg)
 		{
@@ -36,12 +36,12 @@ RecentContentView::RecentContentView(ViewAttachParams attach, RecentContent &rec
 	},
 	clear
 	{
-		UI_TEXT("Clear List"),
+		UI_TEXT("清空以上列表"),
 		attach,
 		[this](const Input::Event &e)
 		{
 			pushAndShowModal(makeView<YesNoAlertView>(
-				UI_TEXT("Really clear the list?"),
+				UI_TEXT("是否要清空最近打开过的游戏列表？"),
 				YesNoAlertView::Delegates
 				{
 					.onYes = [this]
@@ -60,11 +60,19 @@ RecentContentView::RecentContentView(ViewAttachParams attach, RecentContent &rec
 		recentItems.emplace_back(entry.name, attach,
 			[this, &entry](const Input::Event &e)
 			{
-				app().createSystemWithMedia({}, entry.path, appContext().fileUriDisplayName(entry.path), e, {}, attachParams(),
-					[this](const Input::Event &e)
-					{
-						app().launchSystem(e);
-					});
+				auto file = appContext().openAsset(entry.path, OpenFlags{ .test = true, .accessHint = IOAccessHint::All });
+				if(file)
+					app().createSystemWithMedia(std::move(file), entry.path, entry.path, e, {}, attachParams(),
+						[this](const Input::Event& e)
+						{
+							app().launchSystem(e);
+						});
+				else
+					app().createSystemWithMedia({}, entry.path, appContext().fileUriDisplayName(entry.path), e, {}, attachParams(),
+						[this](const Input::Event &e)
+						{
+							app().launchSystem(e);
+						});
 			});
 	}
 	clear.setActive(recentContent_.size());
