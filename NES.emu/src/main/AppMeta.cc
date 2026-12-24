@@ -39,71 +39,71 @@ const NameFilterFunc AppMeta::defaultFsFilter{hasNESExtension};
 constexpr BundledGameInfo gameInfo[] =
 {
 	{
-		UI_TEXT("B - 蝙蝠侠1(中)"), // Batman - The Video Game (T-Chi)
+		UI_TEXT("B - 蝙蝠侠[1](中)"),			// Batman - The Video Game (T-Chi)
 		"batmavidgamc.zip"
 	},
 	{
-		UI_TEXT("B - 蝙蝠侠2 小丑归来(美)"), // Batman - Return of the Joker (USA)
+		UI_TEXT("B - 蝙蝠侠2 小丑归来(美)"),		// Batman - Return of the Joker (USA)
 		"batmaretjok.zip"
 	},
 	{
-		UI_TEXT("B - 蝙蝠侠3 蝙蝠侠归来"), // Batman Returns (USA)
+		UI_TEXT("B - 蝙蝠侠3 蝙蝠侠归来"),		// Batman Returns (USA)
 		"batmanreturns.zip"
 	},
 	{
-		UI_TEXT("C - 超级马力欧兄弟2(美)"), // Super Mario Bros. 2 (USA) (Rev A)
+		UI_TEXT("C - 超级马力欧兄弟2(美)"),		// Super Mario Bros. 2 (USA) (Rev A)
 		"smb2.zip"
 	},
 	{
-		UI_TEXT("C - 超级马力欧兄弟3(中)"), // Super Mario Bros. 3 (T-Chi)
+		UI_TEXT("C - 超级马力欧兄弟3(中)"),		// Super Mario Bros. 3 (T-Chi)
 		"smb3c.zip"
 	},
 	{
-		UI_TEXT("C - 成龙之龙(美)"), // Jackie Chan (USA)
+		UI_TEXT("C - 成龙之龙(美)"),				// Jackie Chan (USA)
 		"jackiechan.zip"
 	},
 	{
-		UI_TEXT("C - 赤色要塞(中)"), // Jackal (T-Chi, v1.1)
+		UI_TEXT("C - 赤色要塞(中)"),				// Jackal (T-Chi, v1.1)
 		"jackalc.zip"
 	},
 	{
-		UI_TEXT("C - 赤影战士(中)"), // Kage (T-Chi, v2.0)
+		UI_TEXT("C - 赤影战士(中)"),				// Kage (T-Chi, v2.0)
 		"kagec.zip"
 	},
 	{
-		UI_TEXT("C - 穿越火线(日)"), // Cross Fire (Japan)
+		UI_TEXT("C - 穿越火线(日)"),				// Cross Fire (Japan)
 		"crossfire.zip"
 	},
 	{
-		UI_TEXT("E - 俄罗斯方块(美)"), // Tetris (USA)
+		UI_TEXT("E - 俄罗斯方块(美)"),			// Tetris (USA)
 		"tetris.zip"
 	},
 	{
-		UI_TEXT("E - 恶魔城1(中)"), // Akumajou Dracula (T-Chi)
+		UI_TEXT("E - 恶魔城[1](中)"),			// Akumajou Dracula (T-Chi)
 		"akumajoudraculac.zip"
 	},
 	{
-		UI_TEXT("E - 恶魔城2 西蒙的冒险(美)"), // Castlevania II - Simon's Quest (USA)
+		UI_TEXT("E - 恶魔城2 西蒙的冒险(美)"),	// Castlevania II - Simon's Quest (USA)
 		"castlii.zip"
 	},
 	{
-		UI_TEXT("E - 恶魔城3 德古拉的诅咒(美)"), // Castlevania III - Dracula's Curse (USA)
+		UI_TEXT("E - 恶魔城3 德古拉的诅咒(美)"),	// Castlevania III - Dracula's Curse (USA)
 		"castliii.zip"
 	},
 	{
-		UI_TEXT("E - 恶魔王子 少年德古拉(英)"), // Kid Dracula (English)
+		UI_TEXT("E - 恶魔王子 少年德古拉(英)"),	// Kid Dracula (English)
 		"kiddracula.zip"
 	},
 	{
-		UI_TEXT("H - 魂斗罗1(中)"), // Contra (T-Chi)
+		UI_TEXT("H - 魂斗罗一代(中)"),			// Contra (T-Chi)
 		"contrac.zip"
 	},
 	{
-		UI_TEXT("H - 魂斗罗2 超级魂斗罗(中)"), // Super Contra (T-Chi)
+		UI_TEXT("H - 魂斗罗二代 超级魂斗罗(中)"), // Super Contra (T-Chi)
 		"supercontrac.zip"
 	},
 	{
-		UI_TEXT("H - 魂斗罗力量(中)"), // Contra Force (2nd option, T-Chi)
+		UI_TEXT("H - 魂斗罗力量(中)"),			// Contra Force (2nd option, T-Chi)
 		"contraforcec.zip"
 	},
 	{
@@ -111,195 +111,195 @@ constexpr BundledGameInfo gameInfo[] =
 		"hinothouhen.zip"
 	},
 	{
-		UI_TEXT("J - 机械战警1(美)"), // RoboCop (USA)
+		UI_TEXT("J - 机械战警[1](美)"),			// RoboCop (USA)
 		"robocop.zip"
 	},
 	{
-		UI_TEXT("J - 机械战警2(美)"), // RoboCop 2 (USA)
+		UI_TEXT("J - 机械战警2(美)"),			// RoboCop 2 (USA)
 		"robocop2.zip"
 	},
 	{
-		UI_TEXT("J - 机械战警3(美)"), // RoboCop 3 (USA)
+		UI_TEXT("J - 机械战警3(美)"),			// RoboCop 3 (USA)
 		"robocop3.zip"
 	},
 	{
-		UI_TEXT("K - 空中魂斗罗(美)"), // S.C.A.T. - Special Cybernetic Attack Team (USA)
+		UI_TEXT("K - 空中魂斗罗(美)"),			// S.C.A.T. - Special Cybernetic Attack Team (USA)
 		"scat.zip"
 	},
 	{
-		UI_TEXT("K - 空中魂斗罗 最终任务(英)"), // Final Mission (T-Eng)
+		UI_TEXT("K - 空中魂斗罗 最终任务(英)"),	// Final Mission (T-Eng)
 		"finalmission.zip"
 	},
 	{
-		UI_TEXT("K - 魁！！男塾 疾风一号生(英)"), // Sakigake!! Otoko Juku - Shippuu Ichi Gou Sei (T-Eng)
+		UI_TEXT("K - 魁！！男塾 疾风一号生(英)"),	// Sakigake!! Otoko Juku - Shippuu Ichi Gou Sei (T-Eng)
 		"sakigake.zip"
 	},
 	{
-		UI_TEXT("L - 绿色兵团(美)"), // Rush'n Attack (USA)
+		UI_TEXT("L - 绿色兵团(美)"),				// Rush'n Attack (USA)
 		"rushnattack.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人1(美)"), // Mega Man (USA)
+		UI_TEXT("L - 洛克人[1](美)"),			// Mega Man (USA)
 		"megaman.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人2(美)"), // Mega Man 2 (USA)
+		UI_TEXT("L - 洛克人2(美)"),				// Mega Man 2 (USA)
 		"megaman2.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人3(美)"), // Mega Man 3 (USA)
+		UI_TEXT("L - 洛克人3(美)"),				// Mega Man 3 (USA)
 		"megaman3.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人4(美)"), // Mega Man 4 (USA) (Rev A)
+		UI_TEXT("L - 洛克人4(美)"),				// Mega Man 4 (USA) (Rev A)
 		"megaman4.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人5(美)"), // Mega Man 5 (USA)
+		UI_TEXT("L - 洛克人5(美)"),				// Mega Man 5 (USA)
 		"megaman5.zip"
 	},
 	{
-		UI_TEXT("L - 洛克人6(美)"), // Mega Man 6 (USA)
+		UI_TEXT("L - 洛克人6(美)"),				// Mega Man 6 (USA)
 		"megaman6.zip"
 	},
 	{
-		UI_TEXT("M - 马戏团(日)"), // Circus Charlie (Japan)
+		UI_TEXT("M - 马戏团(日)"),				// Circus Charlie (Japan)
 		"circuscharlie.zip"
 	},
 	{
-		UI_TEXT("M - 冒险岛1(美)"), // Adventure Island (USA)
+		UI_TEXT("M - 冒险岛[1](美)"),			// Adventure Island (USA)
 		"adventureisland.zip"
 	},
 	{
-		UI_TEXT("M - 冒险岛2(美)"), // Adventure Island II (USA)
+		UI_TEXT("M - 冒险岛2(美)"),				// Adventure Island II (USA)
 		"advenislii.zip"
 	},
 	{
-		UI_TEXT("M - 冒险岛3(美)"), // Adventure Island 3 (USA)
+		UI_TEXT("M - 冒险岛3(美)"),				// Adventure Island 3 (USA)
 		"advenisl3.zip"
 	},
 	{
-		UI_TEXT("M - 冒险岛4(英)"), // Adventure Island IV (T-Eng)
+		UI_TEXT("M - 冒险岛4(英)"),				// Adventure Island IV (T-Eng)
 		"advenisliv.zip"
 	},
 	{
-		UI_TEXT("M - 密特罗德初代(美)"), // Metroid (USA)
+		UI_TEXT("M - 密特罗德初代(美)"),			// Metroid (USA)
 		"metroid.zip"
 	},
 	{
-		UI_TEXT("M - 密特罗德 叛逆黎明(美)"), // Metroid - Rogue Dawn (USA)
+		UI_TEXT("M - 密特罗德 叛逆黎明(美)"),		// Metroid - Rogue Dawn (USA)
 		"metrorogdaw.zip"
 	},
 	{
-		UI_TEXT("Q - Q版沙罗曼蛇(英)"), // Parodius Da! (T-Eng)
+		UI_TEXT("Q - Q版沙罗曼蛇(英)"),			// Parodius Da! (T-Eng)
 		"parodiusda.zip"
 	},
 	{
-		UI_TEXT("R - 人间兵器(美)"), // Code Name - Viper (USA)
+		UI_TEXT("R - 人间兵器(美)"),				// Code Name - Viper (USA)
 		"codenam.zip"
 	},
 	{
-		UI_TEXT("R - 忍者龙剑传1(美)"), // Ninja Gaiden (USA)
+		UI_TEXT("R - 忍者龙剑传[1](美)"),			// Ninja Gaiden (USA)
 		"ninjagaiden.zip"
 	},
 	{
-		UI_TEXT("R - 忍者龙剑传2 暗黑的邪神剑(美)"), // Ninja Gaiden II - The Dark Sword of Chaos (USA)
+		UI_TEXT("R - 忍者龙剑传2 暗黑的邪神剑(美)"),	// Ninja Gaiden II - The Dark Sword of Chaos (USA)
 		"ninjagaiii.zip"
 	},
 	{
-		UI_TEXT("R - 忍者龙剑传3 黄泉的方舟(美)"), // Ninja Gaiden III - The Ancient Ship of Doom (USA)
+		UI_TEXT("R - 忍者龙剑传3 黄泉的方舟(美)"),	// Ninja Gaiden III - The Ancient Ship of Doom (USA)
 		"ninjagaiiii.zip"
 	},
 	{
-		UI_TEXT("R - 忍者神龟1 激龟忍者传(中)"), // Teenage Mutant Ninja Turtles (T-Chi, v1.0)
+		UI_TEXT("R - 忍者神龟[1] 激龟忍者传(中)"),	// Teenage Mutant Ninja Turtles (T-Chi, v1.0)
 		"tmntc.zip"
 	},
 	{
-		UI_TEXT("R - 忍者神龟2 街机移植版(美)"), // Teenage Mutant Ninja Turtles II - The Arcade Game (USA)
+		UI_TEXT("R - 忍者神龟2 街机移植版(美)"),	// Teenage Mutant Ninja Turtles II - The Arcade Game (USA)
 		"tmntiiarcgam.zip"
 	},
 	{
-		UI_TEXT("R - 忍者神龟3 曼哈顿计划(美)"), // Teenage Mutant Ninja Turtles III - The Manhattan Project (USA)
+		UI_TEXT("R - 忍者神龟3 曼哈顿计划(美)"),	// Teenage Mutant Ninja Turtles III - The Manhattan Project (USA)
 		"tmntiii.zip"
 	},
 	{
-		UI_TEXT("R - 忍者神龟格斗"), // Teenage Mutant Ninja Turtles Tournament Fighters (USA)
+		UI_TEXT("R - 忍者神龟格斗"),				// Teenage Mutant Ninja Turtles Tournament Fighters (USA)
 		"tmnttoufig.zip"
 	},
 	{
-		UI_TEXT("S - SD快打旋风(美)"), // Mighty Final Fight (USA)
+		UI_TEXT("S - SD快打旋风(美)"),			// Mighty Final Fight (USA)
 		"mightfinfig.zip"
 	},
 	{
-		UI_TEXT("S - 三眼神童(中)"), // Mitsume ga Tooru (T-Chi)
+		UI_TEXT("S - 三眼神童(中)"),				// Mitsume ga Tooru (T-Chi)
 		"mitsumegatooruc.zip"
 	},
 	{
-		UI_TEXT("S - 沙罗曼蛇(美)"), // Life Force (USA)
+		UI_TEXT("S - 沙罗曼蛇(美)"),				// Life Force (USA)
 		"lifeforce.zip"
 	},
 	{
-		UI_TEXT("S - 沙罗曼蛇(中)"), // Salamander (T-Chi, v1.2)
+		UI_TEXT("S - 沙罗曼蛇(中)"),				// Salamander (T-Chi, v1.2)
 		"salamanderc.zip"
 	},
 	{
-		UI_TEXT("S - 双截龙1(美)"), // Double Dragon (USA)
+		UI_TEXT("S - 双截龙[1](美)"),			// Double Dragon (USA)
 		"doubledragon.zip"
 	},
 	{
-		UI_TEXT("S - 双截龙2 复仇(美)"), // Double Dragon II - The Revenge (USA)
+		UI_TEXT("S - 双截龙2 复仇(美)"),			// Double Dragon II - The Revenge (USA)
 		"doubldraii.zip"
 	},
 	{
-		UI_TEXT("S - 双截龙3 罗塞塔之石(美)"), // Double Dragon III - The Sacred Stones (USA)
+		UI_TEXT("S - 双截龙3 罗塞塔之石(美)"),	// Double Dragon III - The Sacred Stones (USA)
 		"doubldraiii.zip"
 	},
 	{
-		UI_TEXT("S - 松鼠大作战1(美)"), // Chip 'n Dale - Rescue Rangers (USA)
+		UI_TEXT("S - 松鼠大作战[1](美)"),			// Chip 'n Dale - Rescue Rangers (USA)
 		"chipndalresra.zip"
 	},
 	{
-		UI_TEXT("S - 松鼠大作战2(美)"), // Chip 'n Dale - Rescue Rangers 2 (USA)
+		UI_TEXT("S - 松鼠大作战2(美)"),			// Chip 'n Dale - Rescue Rangers 2 (USA)
 		"chipndalresra2.zip"
 	},
 	{
-		UI_TEXT("T - 坦克大战(日)"), // BattleCity (Japan)
+		UI_TEXT("T - 坦克大战(日)"),				// BattleCity (Japan)
 		"battlecity.zip"
 	},
 	{
-		UI_TEXT("T - 淘金者1(美)"), // Lode Runner (USA)
+		UI_TEXT("T - 淘金者(美)"),				// Lode Runner (USA)
 		"loderunner.zip"
 	},
 	{
-		UI_TEXT("T - 淘金者2(日)"), // Championship Lode Runner (Japan)
+		UI_TEXT("T - 淘金者锦标赛(日)"),			// Championship Lode Runner (Japan)
 		"champlodrun.zip"
 	},
 	{
-		UI_TEXT("T - 特种部队1(美)"), // G.I. Joe - A Real American Hero (USA)
+		UI_TEXT("T - 特种部队一代(美)"),			// G.I. Joe - A Real American Hero (USA)
 		"gijoeareamhe.zip"
 	},
 	{
-		UI_TEXT("T - 特种部队2(美)"), // G.I. Joe - The Atlantis Factor (USA)
+		UI_TEXT("T - 特种部队二代(美)"),			// G.I. Joe - The Atlantis Factor (USA)
 		"gijoeatlfa.zip"
 	},
 	{
-		UI_TEXT("T - 踢王(美)"), // Kick Master (USA)
+		UI_TEXT("T - 踢王(美)"),					// Kick Master (USA)
 		"kickmaster.zip"
 	},
 	{
-		UI_TEXT("T - 脱狱(美)"), // P.O.W. - Prisoners of War (USA)
+		UI_TEXT("T - 脱狱(美)"),					// P.O.W. - Prisoners of War (USA)
 		"pow.zip"
 	},
 	{
-		UI_TEXT("X - 星际魂斗罗(美)"), // Journey to Silius (USA)
+		UI_TEXT("X - 星际魂斗罗(美)"),			// Journey to Silius (USA)
 		"journsil.zip"
 	},	
 	{
-		UI_TEXT("Y - 宇宙巡航机1(美)"), // Gradius (USA)
+		UI_TEXT("Y - 宇宙巡航机[1](美)"),			// Gradius (USA)
 		"gradius.zip"
 	},
 	{
-		UI_TEXT("Y - 宇宙巡航机2(日)"), // Gradius II (Japan)
+		UI_TEXT("Y - 宇宙巡航机2(日)"),			// Gradius II (Japan)
 		"gradiusii.zip"
 	}
 };
