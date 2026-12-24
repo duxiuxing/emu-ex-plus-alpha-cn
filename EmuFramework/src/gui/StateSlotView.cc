@@ -88,6 +88,7 @@ StateSlotView::StateSlotView(ViewAttachParams attach):
 
 void StateSlotView::onShow()
 {
+	slotHeading.compile(slotHeadingName(app()));
 	refreshSlots();
 	place();
 }
