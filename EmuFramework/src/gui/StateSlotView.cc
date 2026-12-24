@@ -25,7 +25,7 @@ constexpr SystemLogger log{"StateSlotView"};
 static auto slotHeadingName(EmuApp& app)
 {
 	return std::format(
-		UI_TEXT("当前的存档槽位序号：{}"),
+		UI_TEXT("当前存档槽位的序号：{}"),
 		app.stateSlot());
 }
 
