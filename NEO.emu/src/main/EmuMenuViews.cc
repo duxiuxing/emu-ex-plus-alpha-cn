@@ -418,7 +418,7 @@ constexpr RomListEntry romlist[] // romlist 的排序决定 GameListView 里的�
 	{ "ncombat",	0 },	// R - 忍者大战
 	{ "ncombath",	0 },
 	{ "ncommand",	0 },	// R - 忍者指令
-	{ "stakwin",	0 },	// S - 赛马冠军1
+	{ "stakwin",	0 },	// S - 赛马冠军[1]
 	{ "stakwin2",	0 },	// S - 赛马冠军2
 	{ "jockeygp",	1 },	// S - 赛马大奖赛
 	{ "3countb",	0 },	// S - 三回合较量
@@ -461,7 +461,6 @@ constexpr RomListEntry romlist[] // romlist 的排序决定 GameListView 里的�
 	{ "shocktra",	0 },
 	{ "shocktr2",	0 },	// T - 突击骑兵2 第二分队
 	{ "lans2004",	1 },
-	{ "diggerma",	0 },
 	{ "mutnat",		0 },	// W - 外星游龙
 	{ "quizdais",	0 },	// W - 问答大搜查线1 最后倒计时
 	{ "quizdai2",	0 },	// W - 问答大搜查线2 问答迷侦探
@@ -495,6 +494,7 @@ constexpr RomListEntry romlist[] // romlist 的排序决定 GameListView 里的�
 	{ "rbff2k",		0 },
 	{ "irrmaze",	1 },	// Z - 终极电流急急棒
 	{ "lresort",	0 },	// Z - 终极手段
+	{ "diggerma",	0 },	// Z - 钻地先生
 };
 
 static FS::PathString gameFilePath(EmuApp &app, std::string_view name)

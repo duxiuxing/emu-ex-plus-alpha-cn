@@ -94,6 +94,12 @@ void NeoSystem::writeConfig(ConfigType type, FileIO &io)
 
 void NeoSystem::translate_long_name(ROM_DEF* drv)
 {
+	/*
+	* 翻译规则：
+	* 1. 1G1R
+	* 2. 有 Bug 的游戏不翻译
+	* 3. 非官方正式发布的游戏不翻译
+	*/
 	static std::map<std::string_view, std::string_view> s_drvName2DisplayName = {
 		// 英文名首字符为数字的游戏
 		{ "2020bb",		"# - 2020超级棒球" },		// 2020 Super Baseball
@@ -110,7 +116,7 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		// 英文名首字母为 B 的游戏
 		{ "bakatono",	"S - 傻瓜殿下麻将漫游记" },	// Bakatonosama Mahjong Manyuuki
 		{ "bangbead",	"P - 碰碰球" },				// Bang Bead
-	//	{ "bbbuster",	"B - 爆炸克星" },			// Bang Bang Busters，有 Bug 故跳过
+	//	{ "bbbuster",	"B - 爆炸克星" },			// Bang Bang Busters，有 Bug
 		{ "bjourney",	"L - 蓝色之旅" },			// Blue's Journey
 		{ "blazstar",	"S - 闪亮之星" },			// Blazing Star
 		{ "breakers",	"B - 爆裂人[1]" },			// Breakers
@@ -125,13 +131,14 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		{ "cyberlip",	"Z - 战斗边缘" },			// Cyber-Lip
 		{ "marukodq",	"Y - 樱桃小丸子豪华问答" },	// Chibi Marukochan Deluxe Quiz
 		// 英文名首字母为 D 的游戏
+//		{ "diggerma",	"Z - 钻地先生" },			// Digger Man，未正式发布
 		{ "doubledr",	"S - 双截龙格斗" },			// Double Dragon
 		// 英文名首字母为 E 的游戏
 		{ "eightman",	"# - 8号超人" },				// Eight Man
 		// 英文名首字母为 F 的游戏
 		{ "fatfursp",	"E - 饿狼传说[2] 特别版" },	// Fatal Fury Special
 		{ "fatfury1",	"E - 饿狼传说[1] 宿命之战" },	// Fatal Fury - King of Fighters
-		{ "fatfury2",	"E - 饿狼传说2" },			// Fatal Fury 2
+//		{ "fatfury2",	"E - 饿狼传说2" },			// Fatal Fury 2，有 Bug
 		{ "fatfury3",	"E - 饿狼传说3 远古征战" },	// Fatal Fury 3 - Road to the Final Victory
 		{ "fbfrenzy",	"F - 疯狂橄榄球" },			// Football Frenzy
 		{ "fightfev",	"K - 狂热格斗" },			// Fight Fever
@@ -148,7 +155,7 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		{ "ironclad",	"C - 超铁战机" },
 		// J
 		{ "janshin",	"Q - 雀神传说 寻找麻将大师" },
-		{ "jockeygp",	"S - 赛马大奖赛 (有Bug)" },		
+//		{ "jockeygp",	"S - 赛马大奖赛" },			// Jockey Grand Prix，有 Bug
 		// K
 		{ "karnovr",	"D - 斗士的历史2 卡诺夫的复仇" },
 		{ "kizuna",		"F - 风云默示录2 超级组队战" },
@@ -197,7 +204,7 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		{ "pnyaa",		"C - 宠物方块" },
 		{ "popbounc",	"D - 动物方块" },
 		{ "preisle2",	"Y - 原始岛2" },
-		{ "pspikes2",	"C  - 超级排球2" },
+		{ "pspikes2",	"C - 超级排球2" },
 		{ "pulstar",	"H - 惑星战机" },
 		{ "puzzldpr",	"J - 解谜气泡R" },
 		{ "puzzledp",	"J - 解谜气泡" },
@@ -210,9 +217,9 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		{ "rbff1",		"Z - 真饿狼传说[1]" },
 		{ "rbff2",		"Z - 真饿狼传说2 新来者" },
 		{ "rbffspec",	"Z - 真饿狼传说[1] 特别版" },
-		{ "ridhero",	"F - 风速英雄 (有bug)" },
+//		{ "ridhero",	"F - 风速英雄" },			// Riding Hero，有 Bug
 		{ "roboarmy",	"J - 机甲神兵" },
-		{ "rotd",		"L - 龙吼 (有bug)" },
+//		{ "rotd",		"L - 龙吼" },				// Rage of the Dragons，有 Bug
 		// S
 		{ "mosyougi",	"J - 将棋达人" },
 		{ "s1945p",		"D - 打击者1945加强版" },
@@ -240,7 +247,7 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		{ "strhoop",	"J - 街头篮球" },
 		{ "svc",		"Q - 拳皇对街霸 混沌" },
 		// T
-		{ "irrmaze",	"Z - 终极电流急急棒 (有Bug)" },
+//		{ "irrmaze",	"Z - 终极电流急急棒" },	// The Irritating Maze，有 Bug
 		{ "kof94",		"Q - 拳皇94" },
 		{ "kof95",		"Q - 拳皇95" },
 		{ "kof96",		"Q - 拳皇96" },
@@ -263,7 +270,7 @@ void NeoSystem::translate_long_name(ROM_DEF* drv)
 		// V
 		{ "gowcaizr",	"C - 超人学园钢帝王" },
 		{ "viewpoin",	"S - 视觉战机" },
-		{ "vliner",		"S - 水果机 (有Bug)" },
+//		{ "vliner",		"S - 水果机" },		// V-Liner，有 Bug
 		// W
 		{ "wakuwak7",	"H - 火热火热7" },
 		{ "wh1",		"S - 世界英雄[1]" },
