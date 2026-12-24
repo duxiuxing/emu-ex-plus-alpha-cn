@@ -89,8 +89,20 @@ bool RecentContent::readContent(MapIO& io, const EmuSystem& system)
 	auto displayName = system.contentDisplayNameForPath(path);
 	if(displayName.empty())
 	{
-		log.info("skipping missing recent content:{}", path);
-		return true;
+		for(const auto &info : AppMeta::bundledGameInfo)
+		{
+			if(path == info.assetName)
+			{
+				displayName = info.displayName;
+				break;
+			}
+		}
+
+		if(displayName.empty())
+		{
+			log.info("skipping missing recent content:{}", path);
+			return true;
+		}
 	}
 	RecentContentInfo info{path, displayName};
 	const auto &added = recentContentList.emplace_back(info);

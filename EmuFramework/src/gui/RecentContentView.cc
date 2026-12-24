@@ -60,11 +60,19 @@ RecentContentView::RecentContentView(ViewAttachParams attach, RecentContent &rec
 		recentItems.emplace_back(entry.name, attach,
 			[this, &entry](const Input::Event &e)
 			{
-				app().createSystemWithMedia({}, entry.path, appContext().fileUriDisplayName(entry.path), e, {}, attachParams(),
-					[this](const Input::Event &e)
-					{
-						app().launchSystem(e);
-					});
+				auto file = appContext().openAsset(entry.path, OpenFlags{ .test = true, .accessHint = IOAccessHint::All });
+				if(file)
+					app().createSystemWithMedia(std::move(file), entry.path, entry.path, e, {}, attachParams(),
+						[this](const Input::Event& e)
+						{
+							app().launchSystem(e);
+						});
+				else
+					app().createSystemWithMedia({}, entry.path, appContext().fileUriDisplayName(entry.path), e, {}, attachParams(),
+						[this](const Input::Event &e)
+						{
+							app().launchSystem(e);
+						});
 			});
 	}
 	clear.setActive(recentContent_.size());
