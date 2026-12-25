@@ -76,7 +76,7 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("E - 俄罗斯方块(美)"),			// Tetris (USA)
-		"tetris.zip"
+		"tetrisu.zip"
 	},
 	{
 		UI_TEXT("E - 恶魔城[1](中)"),			// Akumajou Dracula (T-Chi)
@@ -111,8 +111,8 @@ constexpr BundledGameInfo gameInfo[] =
 		"hinothouhen.zip"
 	},
 	{
-		UI_TEXT("J - 机械战警[1](美)"),			// RoboCop (USA)
-		"robocop.zip"
+		UI_TEXT("J - 机械战警[1](中)"),			// RoboCop (T-Chi)
+		"robocopsc.zip"
 	},
 	{
 		UI_TEXT("J - 机械战警2(美)"),			// RoboCop 2 (USA)
