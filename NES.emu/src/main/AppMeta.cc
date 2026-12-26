@@ -295,8 +295,8 @@ constexpr BundledGameInfo gameInfo[] =
 		"goonies.zip"
 	},
 	{
-		UI_TEXT("Q - 七宝奇谋2(美)"),			// Goonies II, The (USA)
-		"gooniesiithe.zip"
+		UI_TEXT("Q - 七宝奇谋2(美)"),			// The Goonies II (USA)
+		"goonies2.zip"
 	},
 	{
 		UI_TEXT("R - 人间兵器(美)"),				// Code Name - Viper (USA)

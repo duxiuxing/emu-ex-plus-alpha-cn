@@ -24,12 +24,68 @@ const std::string_view AppMeta::configFilename{"Snes9xP.config"};
 constexpr BundledGameInfo gameInfo[] =
 {
 	{
-		UI_TEXT("H - 魂斗罗3 异形战争(美)"),
-		"Contra III - The Alien Wars (USA).7z"
+		UI_TEXT("B - 鼻涕超人(美)"),				// Boogerman - A Pick and Flick Adventure (USA)
+		"boogerman.zip"
 	},
 	{
-		UI_TEXT("S - 生化怪虫"),
-		"Bio Worm.7z"
+		UI_TEXT("C - 超级咚奇刚[1](美)"),			// Donkey Kong Country (USA)
+		"dkongcountry.zip"
+	},
+	{
+		UI_TEXT("C - 超级咚奇刚2(美)"),			// Donkey Kong Country 2 - Diddy's Kong Quest (USA)
+		"dkongcountry2.zip"
+	},
+	{
+		UI_TEXT("C - 超级咚奇刚3(美)"),			// Donkey Kong Country 3 - Dixie Kong's Double Trouble! (USA)
+		"dkongcountry3.zip"
+	},
+	{
+		UI_TEXT("H - 魂斗罗3 异形战争(美)"),		// Contra III - The Alien Wars (USA)
+		"contra3.zip"
+	},
+	{
+		UI_TEXT("J - 杰森一家 星际海盗入侵(美)"),	// Jetsons, The - Invasion of the Planet Pirates (USA)
+		"jetsons.zip"
+	},
+	{
+		UI_TEXT("J - 金属战斗 猎鹰的复仇(美)"),	// Metal Combat - Falcon's Revenge (USA)
+		"mcombat.zip"
+	},
+	{
+		UI_TEXT("L - 兰博基尼 美国挑战(美)"),		// Lamborghini American Challenge (USA)
+		"lamborghini.zip"
+	},
+	{
+		UI_TEXT("L - 零式赛车(美)"),				// F-Zero (USA)
+		"fzero.zip"
+	},
+	{
+		UI_TEXT("M - 麦登橄榄球98(美)"),			// Madden NFL 98 (USA)
+		"madden98.zip"
+	},
+	{
+		UI_TEXT("M - 美国鼠谭 西部枪鼠(美)"),		// An American Tail - Fievel Goes West (USA)
+		"fievel.zip"
+	},
+	{
+		UI_TEXT("T - 太空蚂蚁战士(美)"),			// B.O.B. (USA)
+		"bob.zip"
+	},
+	{
+		UI_TEXT("Y - 亚当斯一家[1](美)"),			// Addams Family, The (USA)
+		"addamfam.zip"
+	},
+	{
+		UI_TEXT("Y - 亚当斯一家[2] 普格斯利的寻宝(美)"),	// Addams Family, The - Pugsley's Scavenger Hunt (USA)
+		"addamfampugsschu.zip"
+	},
+	{
+		UI_TEXT("Y - 异形3(美)"),				// Alien 3 (USA)
+		"alien3.zip"
+	},
+	{
+		UI_TEXT("Y - 宇宙巡航机3(美)"),			// Gradius III (USA)
+		"gradius3.zip"
 	}
 };
 const std::span<const BundledGameInfo> AppMeta::bundledGameInfo{gameInfo, 2};
