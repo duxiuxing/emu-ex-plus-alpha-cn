@@ -215,6 +215,10 @@ constexpr BundledGameInfo gameInfo[] =
 		"powerblade2.zip"
 	},
 	{
+		UI_TEXT("L - 力量小子(英)"),				// Power Blazer (T-Eng)
+		"powerblazer.zip"
+	},
+	{
 		UI_TEXT("L - 洛克人[1](美)"),			// Mega Man (USA)
 		"megaman.zip"
 	},
