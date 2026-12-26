@@ -39,6 +39,22 @@ const NameFilterFunc AppMeta::defaultFsFilter{hasNESExtension};
 constexpr BundledGameInfo gameInfo[] =
 {
 	{
+		UI_TEXT("# - 1942(英)"),					// 1942 (Japan, USA)
+		"1942.zip"
+	},
+	{
+		UI_TEXT("A - 阿尔法任务(美)"),			// Alpha Mission (USA)
+		"alphamission.zip"
+	},
+	{
+		UI_TEXT("A - 阿尔戈斯战士(中)"),			// Argos no Senshi (T-Chi, v1.11)
+		"argosnosenshic.zip"
+	},
+	{
+		UI_TEXT("# - 1943 中途岛战役(美)"),		// 1943 - The Battle of Midway (USA)
+		"1943.zip"
+	},
+	{
 		UI_TEXT("B - 蝙蝠侠[1](中)"),			// Batman - The Video Game (T-Chi)
 		"batmavidgamc.zip"
 	},
@@ -49,6 +65,14 @@ constexpr BundledGameInfo gameInfo[] =
 	{
 		UI_TEXT("B - 蝙蝠侠3 蝙蝠侠归来"),		// Batman Returns (USA)
 		"batmanreturns.zip"
+	},
+	{
+		UI_TEXT("B - 变形黑侠(美)"),				// Darkman (USA)
+		"darkman.zip"
+	},
+	{
+		UI_TEXT("C - 超惑星战记(美)"),			// Blaster Master (USA)
+		"blastermaster.zip"
 	},
 	{
 		UI_TEXT("C - 超级马力欧兄弟2(美)"),		// Super Mario Bros. 2 (USA) (Rev A)
@@ -75,6 +99,10 @@ constexpr BundledGameInfo gameInfo[] =
 		"crossfire.zip"
 	},
 	{
+		UI_TEXT("D - 帝国战机(英)"),				// Crisis Force (T-Eng)
+		"crisisforce.zip"
+	},
+	{
 		UI_TEXT("E - 俄罗斯方块(美)"),			// Tetris (USA)
 		"tetrisu.zip"
 	},
@@ -91,8 +119,24 @@ constexpr BundledGameInfo gameInfo[] =
 		"castliii.zip"
 	},
 	{
-		UI_TEXT("E - 恶魔王子 少年德古拉(英)"),	// Kid Dracula (English)
+		UI_TEXT("E - 恶魔城外传 少年德古拉(英)"),	// Kid Dracula (English)
 		"kiddracula.zip"
+	},
+	{
+		UI_TEXT("F - 斧王(美)"),					// Astyanax (USA)
+		"astyanax.zip"
+	},
+	{
+		UI_TEXT("G - 功夫猫党(英)"),				// Cat Ninden Teyandee (T-eng)
+		"catnintey.zip"
+	},
+	{
+		UI_TEXT("G - 怪鸭历险记(中)"),			// Darkwing Duck (T-Chi)
+		"darkwingduckc.zip"
+	},
+	{
+		UI_TEXT("H - 荒野大镖客(中)"),			// Gun.Smoke (T-Chi)
+		"gunsmokec.zip"
 	},
 	{
 		UI_TEXT("H - 魂斗罗一代(中)"),			// Contra (T-Chi)
@@ -107,8 +151,16 @@ constexpr BundledGameInfo gameInfo[] =
 		"contraforcec.zip"
 	},
 	{
+		UI_TEXT("H - 火炮侦探(中)"),				// Gun-Dec (T-Chi)
+		"gundecc.zip"
+	},
+	{
 		UI_TEXT("H - 火之鸟凤凰篇 我王的冒险(英)"), // Hinotori Houou Hen - Gaou no Bouken (T-Eng)
 		"hinothouhen.zip"
+	},
+	{
+		UI_TEXT("H - 惑星戒严令(美)"),			// Isolated Warrior (USA)
+		"isolatedwarrior.zip"
 	},
 	{
 		UI_TEXT("J - 机械战警[1](中)"),			// RoboCop (T-Chi)
@@ -123,6 +175,22 @@ constexpr BundledGameInfo gameInfo[] =
 		"robocop3.zip"
 	},
 	{
+		UI_TEXT("J - 加纳战机(中)"),				// Gun Nac (T-Chi)
+		"gunnacc.zip"
+	},
+	{
+		UI_TEXT("J - 剑王(美)"),					// Sword Master (USA)
+		"swordmaster.zip"
+	},
+	{
+		UI_TEXT("K - 科乐美世界[1](中)"),			// Wai Wai World (T-Chi)
+		"waiwaiworldc.zip"
+	},
+	{
+		UI_TEXT("K - 科乐美世界2(英)"),			// Wai Wai World 2 - SOS!! Paseri Jou (T-Eng)
+		"waiwaiwor2.zip"
+	},
+	{
 		UI_TEXT("K - 空中魂斗罗(美)"),			// S.C.A.T. - Special Cybernetic Attack Team (USA)
 		"scat.zip"
 	},
@@ -131,12 +199,20 @@ constexpr BundledGameInfo gameInfo[] =
 		"finalmission.zip"
 	},
 	{
+		UI_TEXT("K - 恐龙战队(英)"),				// Kyouryuu Sentai Juuranger (T-Eng)
+		"kyoursenjuu.zip"
+	},
+	{
 		UI_TEXT("K - 魁！！男塾 疾风一号生(英)"),	// Sakigake!! Otoko Juku - Shippuu Ichi Gou Sei (T-Eng)
 		"sakigake.zip"
 	},
 	{
-		UI_TEXT("L - 绿色兵团(美)"),				// Rush'n Attack (USA)
-		"rushnattack.zip"
+		UI_TEXT("L - 力量刀锋[1](美)"),			// Power Blade (USA)
+		"powerblade.zip"
+	},
+	{
+		UI_TEXT("L - 力量刀锋2(美)"),			// Power Blade 2 (USA)
+		"powerblade2.zip"
 	},
 	{
 		UI_TEXT("L - 洛克人[1](美)"),			// Mega Man (USA)
@@ -163,6 +239,10 @@ constexpr BundledGameInfo gameInfo[] =
 		"megaman6.zip"
 	},
 	{
+		UI_TEXT("L - 绿色兵团(美)"),				// Rush'n Attack (USA)
+		"rushnattack.zip"
+	},
+	{
 		UI_TEXT("M - 马戏团(日)"),				// Circus Charlie (Japan)
 		"circuscharlie.zip"
 	},
@@ -183,6 +263,10 @@ constexpr BundledGameInfo gameInfo[] =
 		"advenisliv.zip"
 	},
 	{
+		UI_TEXT("M - 美国队长与复仇者(美)"),		// Captain America and the Avengers (USA)
+		"captaameandave.zip"
+	},
+	{
 		UI_TEXT("M - 密特罗德初代(美)"),			// Metroid (USA)
 		"metroid.zip"
 	},
@@ -191,8 +275,24 @@ constexpr BundledGameInfo gameInfo[] =
 		"metrorogdaw.zip"
 	},
 	{
+		UI_TEXT("N - 鸟人战队(英)"),				// Choujin Sentai Jetman (T-eng)
+		"choujsenjet.zip"
+	},
+	{
+		UI_TEXT("P - 霹雳神兵(美)"),				// Heavy Barrel (USA)
+		"heavybarrel.zip"
+	},
+	{
 		UI_TEXT("Q - Q版沙罗曼蛇(英)"),			// Parodius Da! (T-Eng)
 		"parodiusda.zip"
+	},
+	{
+		UI_TEXT("Q - 七宝奇谋[1](日)"),			// Goonies (Japan)
+		"goonies.zip"
+	},
+	{
+		UI_TEXT("Q - 七宝奇谋2(美)"),			// Goonies II, The (USA)
+		"gooniesiithe.zip"
 	},
 	{
 		UI_TEXT("R - 人间兵器(美)"),				// Code Name - Viper (USA)
@@ -215,7 +315,7 @@ constexpr BundledGameInfo gameInfo[] =
 		"tmntc.zip"
 	},
 	{
-		UI_TEXT("R - 忍者神龟2 街机移植版(美)"),	// Teenage Mutant Ninja Turtles II - The Arcade Game (USA)
+		UI_TEXT("R - 忍者神龟2 街机版(美)"),		// Teenage Mutant Ninja Turtles II - The Arcade Game (USA)
 		"tmntiiarcgam.zip"
 	},
 	{
@@ -225,6 +325,14 @@ constexpr BundledGameInfo gameInfo[] =
 	{
 		UI_TEXT("R - 忍者神龟格斗"),				// Teenage Mutant Ninja Turtles Tournament Fighters (USA)
 		"tmnttoufig.zip"
+	},
+	{
+		UI_TEXT("R - 忍者蛙(美)"),				// Battletoads (USA)
+		"battletoads.zip"
+	},
+	{
+		UI_TEXT("R - 忍者蛙与双截龙(美)"),		// Battletoads-Double Dragon (USA)
+		"battldoudra.zip"
 	},
 	{
 		UI_TEXT("S - SD快打旋风(美)"),			// Mighty Final Fight (USA)
@@ -267,6 +375,14 @@ constexpr BundledGameInfo gameInfo[] =
 		"battlecity.zip"
 	},
 	{
+		UI_TEXT("T - 唐老鸭历险记[1](美)"),		// DuckTales (USA)
+		"ducktales.zip"
+	},
+	{
+		UI_TEXT("T - 唐老鸭历险记2(中)"),			// DuckTales 2 (T-Chi, v1.1)
+		"ducktales2c.zip"
+	},
+	{
 		UI_TEXT("T - 淘金者(美)"),				// Lode Runner (USA)
 		"loderunner.zip"
 	},
@@ -287,13 +403,41 @@ constexpr BundledGameInfo gameInfo[] =
 		"kickmaster.zip"
 	},
 	{
+		UI_TEXT("T - 兔宝宝历险记[1](美)"),		// Tiny Toon Adventures (USA)
+		"tinytooadv.zip"
+	},
+	{
+		UI_TEXT("T - 兔宝宝历险记2 疯狂乐园大冒险(美)"),	// Tiny Toon Adventures 2 - Trouble in Wackyland (USA)
+		"tinytooadv2trinwa.zip"
+	},
+	{
 		UI_TEXT("T - 脱狱(美)"),					// P.O.W. - Prisoners of War (USA)
 		"pow.zip"
 	},
 	{
+		UI_TEXT("W - 外星战将(美)"),				// Bucky O'Hare (USA)
+		"buckyohare.zip"
+	},
+	{
+		UI_TEXT("W - 顽皮狗(美)"),				// Wacky Races (USA)
+		"wackyraces.zip"
+	},
+	{
 		UI_TEXT("X - 星际魂斗罗(美)"),			// Journey to Silius (USA)
 		"journsil.zip"
-	},	
+	},
+	{
+		UI_TEXT("Y - 影子传说(日)"),				// Kage no Densetsu (Japan)
+		"kagenodensetsu.zip"
+	},
+	{
+		UI_TEXT("Y - 勇士们(美)"),				// Cabal (USA)
+		"cabal.zip"
+	},
+	{
+		UI_TEXT("Y - 游园地(英)"),				// Doki!Doki! Yuuenchi - Crazy Land Daisakusen (T-Eng)
+		"dokidokyuu.zip"
+	},
 	{
 		UI_TEXT("Y - 宇宙巡航机[1](美)"),			// Gradius (USA)
 		"gradius.zip"
@@ -301,6 +445,10 @@ constexpr BundledGameInfo gameInfo[] =
 	{
 		UI_TEXT("Y - 宇宙巡航机2(日)"),			// Gradius II (Japan)
 		"gradiusii.zip"
+	},
+	{
+		UI_TEXT("Z - 中华大仙(日)"),				// Chuuka Taisen (Japan)
+		"chuukataisen.zip"
 	}
 };
 const std::span<const BundledGameInfo> AppMeta::bundledGameInfo{gameInfo, std::size(gameInfo)};
