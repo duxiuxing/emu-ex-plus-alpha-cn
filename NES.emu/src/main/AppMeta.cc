@@ -112,11 +112,11 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("E - 恶魔城2 西蒙的冒险(美)"),	// Castlevania II - Simon's Quest (USA)
-		"castlii.zip"
+		"castl2.zip"
 	},
 	{
 		UI_TEXT("E - 恶魔城3 德古拉的诅咒(美)"),	// Castlevania III - Dracula's Curse (USA)
-		"castliii.zip"
+		"castl3.zip"
 	},
 	{
 		UI_TEXT("E - 恶魔城外传 少年德古拉(英)"),	// Kid Dracula (English)
@@ -256,7 +256,7 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("M - 冒险岛2(美)"),				// Adventure Island II (USA)
-		"advenislii.zip"
+		"advenisl2.zip"
 	},
 	{
 		UI_TEXT("M - 冒险岛3(美)"),				// Adventure Island 3 (USA)
@@ -264,7 +264,7 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("M - 冒险岛4(英)"),				// Adventure Island IV (T-Eng)
-		"advenisliv.zip"
+		"advenisl4.zip"
 	},
 	{
 		UI_TEXT("M - 美国队长与复仇者(美)"),		// Captain America and the Avengers (USA)
@@ -308,11 +308,11 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("R - 忍者龙剑传2 暗黑的邪神剑(美)"),	// Ninja Gaiden II - The Dark Sword of Chaos (USA)
-		"ninjagaiii.zip"
+		"ninjagai2.zip"
 	},
 	{
 		UI_TEXT("R - 忍者龙剑传3 黄泉的方舟(美)"),	// Ninja Gaiden III - The Ancient Ship of Doom (USA)
-		"ninjagaiiii.zip"
+		"ninjagai3.zip"
 	},
 	{
 		UI_TEXT("R - 忍者神龟[1] 激龟忍者传(中)"),	// Teenage Mutant Ninja Turtles (T-Chi, v1.0)
@@ -320,11 +320,11 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("R - 忍者神龟2 街机版(美)"),		// Teenage Mutant Ninja Turtles II - The Arcade Game (USA)
-		"tmntiiarcgam.zip"
+		"tmnt2.zip"
 	},
 	{
 		UI_TEXT("R - 忍者神龟3 曼哈顿计划(美)"),	// Teenage Mutant Ninja Turtles III - The Manhattan Project (USA)
-		"tmntiii.zip"
+		"tmnt3.zip"
 	},
 	{
 		UI_TEXT("R - 忍者神龟格斗"),				// Teenage Mutant Ninja Turtles Tournament Fighters (USA)
@@ -360,11 +360,11 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("S - 双截龙2 复仇(美)"),			// Double Dragon II - The Revenge (USA)
-		"doubldraii.zip"
+		"doubldra2.zip"
 	},
 	{
 		UI_TEXT("S - 双截龙3 罗塞塔之石(美)"),	// Double Dragon III - The Sacred Stones (USA)
-		"doubldraiii.zip"
+		"doubldra3.zip"
 	},
 	{
 		UI_TEXT("S - 松鼠大作战[1](美)"),			// Chip 'n Dale - Rescue Rangers (USA)
@@ -448,7 +448,7 @@ constexpr BundledGameInfo gameInfo[] =
 	},
 	{
 		UI_TEXT("Y - 宇宙巡航机2(日)"),			// Gradius II (Japan)
-		"gradiusii.zip"
+		"gradius2.zip"
 	},
 	{
 		UI_TEXT("Z - 中华大仙(日)"),				// Chuuka Taisen (Japan)
