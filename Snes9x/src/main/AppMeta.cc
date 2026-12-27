@@ -28,6 +28,10 @@ constexpr BundledGameInfo gameInfo[] =
 		"boogerman.zip"
 	},
 	{
+		UI_TEXT("C - 超级保龄球(美)"),			// Super Bowling (USA)
+		"superbowling.zip"
+	},
+	{
 		UI_TEXT("C - 超级咚奇刚[1](美)"),			// Donkey Kong Country (USA)
 		"dkongcountry.zip"
 	},
@@ -38,6 +42,46 @@ constexpr BundledGameInfo gameInfo[] =
 	{
 		UI_TEXT("C - 超级咚奇刚3(美)"),			// Donkey Kong Country 3 - Dixie Kong's Double Trouble! (USA)
 		"dkongcountry3.zip"
+	},
+	{
+		UI_TEXT("C - 超级豆豆君[1](日)"),			// Super Gussun Oyoyo (Japan)
+		"sgo.zip"
+	},
+	{
+		UI_TEXT("C - 超级豆豆君2(日)"),			// Super Gussun Oyoyo 2 (Japan)
+		"sgo2.zip"
+	},
+	{
+		UI_TEXT("C - 超级马力欧全明星(美)"),		// Super Mario All-Stars (USA)
+		"smallstar.zip"
+	},
+	{
+		UI_TEXT("C - 超级马力欧赛车(美)"),		// Super Mario Kart (USA)
+		"smkart.zip"
+	},
+	{
+		UI_TEXT("C - 超级马力欧世界[1] 超级马力欧兄弟4(日)"),	// Super Mario World - Super Mario Bros. 4 (Japan)
+		"smworld.zip"
+	},
+	{
+		UI_TEXT("C - 超级马力欧世界2 耀西岛(美)"),	// Super Mario World 2 - Yoshi's Island (USA)
+		"smworld2.zip"
+	},
+	{
+		UI_TEXT("C - 超级密特罗德(英)"),			// Super Metroid (Japan, USA)
+		"supermetroid.zip"
+	},
+	{
+		UI_TEXT("D - 夺宝奇兵 最伟大的冒险(美)"),	// Indiana Jones' Greatest Adventures (USA)
+		"indianajones.zip"
+	},
+	{
+		UI_TEXT("F - 浮与沉(美)"),				// S.O.S - Sink or Swim (USA)
+		"sos.zip"
+	},
+	{
+		UI_TEXT("H - 豪血寺一族(美)"),			// Power Instinct (USA)
+		"powerins.zip"
 	},
 	{
 		UI_TEXT("H - 魂斗罗3 异形战争(美)"),		// Contra III - The Alien Wars (USA)
@@ -68,8 +112,36 @@ constexpr BundledGameInfo gameInfo[] =
 		"fievel.zip"
 	},
 	{
+		UI_TEXT("N - NHL冰球98(美)"),			// NHL 98 (USA)
+		"nhl98.zip"
+	},
+	{
+		UI_TEXT("N - 南国少年 奇小邪(日)"),		// Nangoku Shounen Papuwa-kun (Japan)
+		"nsp.zip"
+	},
+	{
+		UI_TEXT("R - 忍者神龟4 时光神龟(美)"),	// Teenage Mutant Ninja Turtles IV - Turtles in Time (USA)
+		"tmnt4.zip"
+	},
+	{
+		UI_TEXT("R - 日落骑士(美)"),				// Sunset Riders (USA)
+		"sunsetriders.zip"
+	},
+	{
+		UI_TEXT("S - 史酷比之谜(美)"),			// Scooby-Doo Mystery (USA)
+		"scooby.zip"
+	},
+	{
 		UI_TEXT("T - 太空蚂蚁战士(美)"),			// B.O.B. (USA)
 		"bob.zip"
+	},
+	{
+		UI_TEXT("W - 瓦力欧之森(美)"),			// Wario's Woods (USA)
+		"wario.zip"
+	},
+	{
+		UI_TEXT("X - 星际火狐(美)"),				// Star Fox (USA)
+		"starfox.zip"
 	},
 	{
 		UI_TEXT("Y - 亚当斯一家[1](美)"),			// Addams Family, The (USA)
@@ -78,6 +150,10 @@ constexpr BundledGameInfo gameInfo[] =
 	{
 		UI_TEXT("Y - 亚当斯一家[2] 普格斯利的寻宝(美)"),	// Addams Family, The - Pugsley's Scavenger Hunt (USA)
 		"addamfampugsschu.zip"
+	},
+	{
+		UI_TEXT("Y - 亚克斯传说(日)"),			// Arcus Spirits (Japan)
+		"arcusspirits.zip"
 	},
 	{
 		UI_TEXT("Y - 异形3(美)"),				// Alien 3 (USA)
