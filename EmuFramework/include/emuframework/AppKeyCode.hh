@@ -83,7 +83,7 @@ inline constexpr std::array genericGamepadAppKeyCodeMap
 {
 	KeyMapping{appKeys.openMenu, Input::Keycode::JS2_YAXIS_POS}, KeyMapping{appKeys.loadState, Input::Keycode::JS2_YAXIS_NEG},
 	KeyMapping{appKeys.decStateSlot, Input::Keycode::JS2_XAXIS_NEG}, KeyMapping{appKeys.incStateSlot, Input::Keycode::JS2_XAXIS_POS},
-	KeyMapping{appKeys.fastForward, Input::Keycode::GAME_L2},
+	KeyMapping{appKeys.fastForward, Input::Keycode::GAME_RIGHT_THUMB},
 };
 
 inline constexpr std::array genericGamepadModifierAppKeyCodeMap
