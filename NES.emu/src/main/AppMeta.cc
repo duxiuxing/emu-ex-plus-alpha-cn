@@ -155,7 +155,7 @@ constexpr BundledGameInfo gameInfo[] =
 		"donkeykongjr.zip"
 	},
 	{
-		UI_TEXT(""D - 咚奇刚3(美)"),				// Donkey Kong 3 (USA)
+		UI_TEXT("D - 咚奇刚3(美)"),				// Donkey Kong 3 (USA)
 		"donkeykong3.zip"
 	},
 	{
